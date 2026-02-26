@@ -119,7 +119,7 @@ class SugarCRMClient:
         package_name = package.get('name', 'Unknown')
 
         # Skip packages created by module builder
-        if package.get('createdByModuleBuilder') is True:
+        if package.get('createdByModuleBuilder') == 1:
             print(f"  ⊘ Skipped package: {package_name} (ID: {package_id}) - Created by Module Builder")
             return {"skipped": True, "reason": "createdByModuleBuilder"}
 
